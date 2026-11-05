@@ -1,7 +1,7 @@
-# AMCS Design Documentation (Public)
+# amax Design Documentation (Public)
 
-Public design documentation for the **Airymax Compute Stack (AMCS)** —
-`amcs`, the integration and supervision layer on top of llama.cpp/ggml
+Public design documentation for **AirymaxCompute** —
+`amax`, the integration and supervision layer on top of llama.cpp/ggml
 for x86_64, aarch64, and riscv64.
 
 Contents planned here:
